@@ -1,101 +1,115 @@
-# LifeHub — Personal Life & Finance Management Platform
+# LifeHub — Personal Life & Finance Management
 
-LifeHub is a centralized personal management web application designed to bring everyday planning, personal records, financial tracking, and shared group expenses into one organized workspace.
+LifeHub is a web application that helps you manage everyday activities and personal finances from one place.
 
-Instead of moving between separate tools to manage tasks, notes, goals, reminders, budgets, and shared spending, users can access these activities through a single responsive dashboard. The application combines a React-based interface with Supabase authentication and a PostgreSQL database, with Row Level Security (RLS) policies helping protect user-specific information.
+You can use it to keep track of what you need to do, save notes and ideas, set goals and reminders, record your income and spending, and split shared bills with other people. Instead of maintaining separate lists, spreadsheets, and expense records, LifeHub brings these tools together in one simple workspace.
 
-## Project Overview
+## What Can You Do with LifeHub?
 
-LifeHub is built around five connected areas:
+LifeHub is organised into five main sections:
 
-- **Dashboard** — a consolidated view of important activity and personal progress.
-- **Life** — a workspace for tasks, notes, goals, reminders, and ideas.
-- **Finance** — personal income, expenses, and monthly budget tracking.
-- **Splitwise** — group expense sharing, member balances, and settlements.
-- **Profile** — account and personal profile management.
-
-The goal is to make routine personal management simpler, more visible, and easier to maintain over time.
-
-## Why Was LifeHub Developed?
-
-Everyday personal information often becomes scattered across multiple applications: one for to-do lists, another for notes, a spreadsheet for expenses, a calendar for reminders, and a separate tool for splitting group bills.
-
-This fragmented approach can make it harder to maintain a clear picture of priorities, commitments, and finances. LifeHub was developed to bring these common workflows together in one practical application.
-
-The project also represents a hands-on implementation of a modern web application: from interface design and reusable components to authentication, database modelling, access policies, and deployment.
-
-## Why Is It Useful?
-
-LifeHub provides one place to:
-
-- Organize personal and work-related tasks.
-- Keep notes and ideas accessible.
-- Define goals and monitor progress.
-- Record reminders and important follow-ups.
-- Track income, expenses, and monthly budgets.
-- Share group expenses and understand who owes whom.
-- Review key activity through a single dashboard.
-
-It is intended for everyday personal organization, individual financial awareness, and managing shared expenses among friends, family, or other groups.
-
-## Key Features
-
-### 1. Personal Dashboard
-
-- Overview of pending tasks and active goals.
-- Monthly savings and financial activity summary.
-- Splitwise net-balance snapshot.
-- Quick access to recent goals and transactions.
-- Centralized view of important personal activity.
-
-### 2. Life Management
-
-The Life workspace brings five everyday productivity tools together:
-
-| Module | Purpose |
+| Section | What it helps you do |
 |---|---|
-| **Tasks** | Create, view, update, and delete tasks. |
-| **Notes** | Maintain personal notes and useful information. |
-| **Goals** | Define goals and keep track of progress. |
-| **Reminders** | Record important reminders and follow-ups. |
-| **Ideas** | Capture ideas for later reference. |
+| **Dashboard** | Get a quick overview of your tasks, goals, money, and shared expense balances. |
+| **Life** | Organise tasks, notes, goals, reminders, and ideas. |
+| **Finance** | Record income and expenses, set monthly budgets, and understand where your money goes. |
+| **Splitwise** | Share group expenses, calculate each member's share, and keep track of payments. |
+| **Profile** | Manage your account details and profile settings. |
 
-### 3. Personal Finance
+## How LifeHub Helps in Everyday Use
 
-- Record income and expenses.
-- Organize transactions by category.
-- View category-wise spending through a chart.
-- Create monthly budgets.
-- Monitor budget usage with visual progress indicators.
-- Review personal financial activity from one section.
+Imagine using LifeHub throughout a normal week:
 
-### 4. Splitwise — Shared Expense Management
+- **Planning your day:** Add tasks you need to complete and keep useful information in Notes.
+- **Working towards something:** Create a goal and update its progress as you move forward.
+- **Remembering important things:** Save reminders and ideas so you can come back to them later.
+- **Keeping track of money:** Add the income you receive and the expenses you make. Set a monthly budget and check how much you have used.
+- **Managing shared bills:** Create a group for a trip, outing, or household expenses. Add expenses, choose who took part, and let LifeHub calculate each person's share.
+- **Checking your overall activity:** Visit the Dashboard for a combined view of important information.
 
-- Create groups for shared activities and expenses.
-- Add existing LifeHub users to a group using their email address.
-- Record expenses and identify who paid.
-- Select the members who participated in each expense.
-- Split an expense equally among selected members.
-- View calculated balances for each group member.
-- Record settlements between members and update balances.
+## Features in Detail
 
-**Understanding balances:** A positive balance means a member is owed money; a negative balance means the member owes money. Balances account for recorded expenses and settlements.
+### 1. Dashboard — Your Quick Overview
 
-### 5. Profile & Account Management
+The Dashboard brings important information together so you can quickly see:
 
-- Manage profile information.
-- Update name and avatar.
-- Change account password.
-- Sign out securely.
+- Pending tasks and active goals.
+- Monthly savings and financial activity.
+- Your net balance in Splitwise groups.
+- Recent goals and transactions.
 
-### 6. Responsive User Interface
+It gives you a convenient starting point without having to open every section separately.
 
-- Sidebar navigation for desktop layouts.
-- App-style bottom navigation for mobile layouts.
-- Layouts designed to adapt to different screen sizes.
-- Consistent interface elements, icons, and visual feedback.
+### 2. Life — Your Personal Organiser
 
-## Technology Stack
+The Life section contains five tools for keeping everyday information organised.
+
+| Tool | How you can use it |
+|---|---|
+| **Tasks** | Add tasks, update them, and keep track of what needs to be done. |
+| **Notes** | Save information, thoughts, and details you may need later. |
+| **Goals** | Set personal goals and monitor your progress. |
+| **Reminders** | Keep a record of important dates and follow-ups. |
+| **Ideas** | Quickly capture ideas for future use. |
+
+### 3. Finance — Understand Your Money
+
+The Finance section helps you maintain a record of your personal finances.
+
+- Add money received as income.
+- Record day-to-day expenses.
+- Group transactions by category.
+- View spending by category through charts.
+- Set a budget for each month.
+- Check budget usage through visual progress indicators.
+
+This makes it easier to review your spending and see how it compares with the budget you have set.
+
+### 4. Splitwise — Share Expenses with Others
+
+Use Splitwise when you share expenses with friends, family, flatmates, or a group travelling together.
+
+**How it works:**
+
+1. Create a group for an activity or shared expense.
+2. Add other registered LifeHub users to the group using their email address.
+3. Record an expense and select the person who paid.
+4. Select the members who participated in that expense.
+5. LifeHub divides the amount equally among the selected members.
+6. View each member's balance and record payments when someone settles up.
+
+**Understanding the balance:**
+- A **positive balance** means that the member should receive money.
+- A **negative balance** means that the member needs to pay money.
+
+Balances are calculated using the expenses and settlements recorded in the group.
+
+### 5. Profile — Manage Your Account
+
+The Profile section lets you:
+- View and update your profile information.
+- Change your name and avatar.
+- Change your account password.
+- Sign out of your account.
+
+### 6. Designed for Desktop and Mobile
+
+LifeHub uses a responsive layout that adapts to different screen sizes. Desktop users get sidebar navigation, while mobile users get app-style bottom navigation, making the main sections easy to access on different devices.
+
+## Who Can Use LifeHub?
+
+LifeHub is designed for anyone who wants to keep everyday planning and personal money records organised.
+
+It can be useful for:
+- Individuals managing their daily tasks and personal goals.
+- People who want to record income, expenses, and monthly budgets.
+- Friends or families who regularly share bills.
+- Travellers who need to divide trip expenses among a group.
+- Anyone who prefers keeping these activities together instead of using multiple separate tools.
+
+## Technology Behind the Application
+
+LifeHub is built as a full-stack web application. The user interface is developed with React, while Supabase provides authentication and database services.
 
 | Area | Technologies |
 |---|---|
@@ -106,94 +120,68 @@ The Life workspace brings five everyday productivity tools together:
 | **Backend Services** | Supabase |
 | **Database** | PostgreSQL (Supabase) |
 | **Authentication** | Supabase Auth |
-| **Database Security** | Row Level Security (RLS) |
-| **Charts & Data Visualisation** | Recharts |
+| **Data Security** | Row Level Security (RLS) |
+| **Charts** | Recharts |
 | **Icons** | Lucide React |
 | **Date Utilities** | date-fns |
-| **Version Control** | Git and GitHub |
-| **Deployment** | GitHub Pages using the gh-pages deployment workflow |
+| **Version Control & Hosting** | Git, GitHub, GitHub Pages |
 
-## Application Architecture
+## How the Application Works
 
-LifeHub uses a React frontend connected to Supabase services.
+In simple terms, these technologies work together:
 
-- **React** renders the application interface and its interactive sections.
-- **React Router** manages client-side navigation.
-- **Supabase Auth** handles user registration, sign-in, and session management.
-- **PostgreSQL** stores application records.
-- **Row Level Security** applies database-level access rules so users can access their own records and permitted group data.
-- **Vite** provides the development server and production build process.
+- **React** displays the pages, forms, and interactive features.
+- **Supabase Auth** manages account registration, sign-in, and user sessions.
+- **PostgreSQL** stores user information, tasks, transactions, budgets, and shared expense records.
+- **Row Level Security (RLS)** applies database rules to help ensure users can access only their own personal records and the group information they are permitted to see.
+- **Vite** builds the application for development and production.
 
-The application uses a modular structure so that major pages and feature areas can be maintained independently.
+The application is organised into separate feature areas, making it easier to maintain and improve each part.
 
-## Database & Data Security
+## Database & Security
 
-The database schema is maintained in `supabase/schema.sql`. It defines the application's core data structures, including:
+The database structure is maintained in `supabase/schema.sql`. It includes tables and related database rules for:
 
-- User profiles
-- Tasks, notes, goals, reminders, and ideas
-- Expenses and budgets
-- Splitwise groups, group members, shared expenses, and settlements
+- User profiles.
+- Tasks, notes, goals, reminders, and ideas.
+- Income, expenses, and budgets.
+- Splitwise groups, members, shared expenses, and settlements.
 
-The schema also includes a profile-creation trigger and Row Level Security policies. These policies are designed to restrict personal records to their owners while allowing access to shared Splitwise information according to group membership and the configured policies.
+Supabase Row Level Security policies help protect personal records and control access to shared group information. The database schema also includes a trigger for profile creation.
 
-**Important:** The Supabase project must be configured with the schema and environment variables before running a local development instance. Never commit private service-role keys or other secrets to the repository.
+For local development, the Supabase project needs to be configured with the database schema and required environment variables. Private keys and credentials should never be committed to the repository.
 
-## Skills & Development Concepts Demonstrated
+## Development Skills Demonstrated
 
-LifeHub brings together practical skills across frontend development, database integration, and application deployment.
+This project brings together practical work in:
 
-**Frontend Engineering**
-- React component-based development
-- JavaScript ES Modules and application logic
-- Responsive UI development
-- Client-side routing
-- Reusable interface patterns
-- Forms, validation, and user interactions
-- State and session-aware interface handling
+- Building responsive interfaces with React.
+- Creating reusable components and managing application state.
+- Implementing navigation, forms, and user interactions.
+- Connecting a frontend application to Supabase.
+- Designing relational database tables and relationships.
+- Implementing authentication and database access policies.
+- Working with financial summaries, charts, and shared expense calculations.
+- Using Git, GitHub, Vite, and GitHub Pages for development and deployment.
 
-**Backend & Database Integration**
-- Supabase client integration
-- Authentication and session management
-- PostgreSQL schema design
-- Relational data modelling
-- CRUD operations
-- Row Level Security policies
-- Database triggers and access control
+## Future Improvements
 
-**Data & Visualisation**
-- Expense categorisation
-- Budget calculations and progress tracking
-- Shared expense and settlement calculations
-- Chart-based financial summaries
+Possible areas for future development include:
 
-**Development & Delivery**
-- Git and GitHub version control
-- Vite development and production builds
-- Environment-based configuration
-- GitHub Pages deployment
-- Debugging, testing, and iterative UI refinement
-
-## Future Enhancements
-
-Potential areas for future development include:
-
-- Data export and backup options.
+- Exporting and backing up personal data.
 - Recurring tasks, reminders, and budget entries.
 - More detailed financial reports and spending trends.
-- Additional expense-splitting options and settlement summaries.
-- Improved search, filters, and activity history.
+- Additional ways to split expenses and settle balances.
+- Better search, filters, and activity history.
 - Optional calendar integrations and notifications.
 - Further accessibility and performance improvements.
 
-These are possible enhancements and are not presented as existing application features.
+These are ideas for future development, not features currently described as available.
 
-## Project Outcome
+## Project Summary
 
-LifeHub demonstrates how a collection of everyday personal workflows can be brought into one cohesive web application. It combines productivity tools, personal finance tracking, and shared expense management with authentication and database-level access control.
-
-Beyond its practical use, the project provides hands-on experience in building and deploying a full-stack web application using React, Supabase, PostgreSQL, and modern frontend tooling.
+LifeHub brings personal organisation, basic finance tracking, and shared expense management into one application. It helps users keep their plans, records, budgets, and group expenses in one place, while demonstrating how a modern full-stack application can be designed, connected to a database, and deployed.
 
 ---
 
-**Developed by [Aman Jain](https://github.com/AmanJainA)**  
+**Developed by [Aman Jain](https://github.com/AmanJainA)**
